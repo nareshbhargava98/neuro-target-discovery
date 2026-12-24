@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "neuro-target-discovery",
+  "question": "Check the source details attached to a fictional neuroscience review.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "evidence_source"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "evidence_source": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "evidence_source": null
+      }
+    }
+  ]
+}

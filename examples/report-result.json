@@ -1,0 +1,12 @@
+{
+  "project": "neuro-target-discovery",
+  "sources": [
+    "src/neuro_target_discovery/data/synthetic_compounds.json",
+    "src/neuro_target_discovery/data/synthetic_peptides.json",
+    "src/neuro_target_discovery/data/synthetic_target_evidence.json"
+  ],
+  "status": "Human review required",
+  "count": 24,
+  "denominator": 44,
+  "percent": 54.55
+}

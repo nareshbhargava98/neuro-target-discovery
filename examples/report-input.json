@@ -1,0 +1,18 @@
+{
+  "project": "neuro-target-discovery",
+  "domain": "Neuroscience",
+  "title": "Are all records the same kind?",
+  "baseline": "Entries across files",
+  "observed": "Evidence entries",
+  "total": 44,
+  "value": 24,
+  "method": "Count entries by file rather than treating every row as an independent study.",
+  "interpretation": "The other files contain 12 compound entries and 8 peptide entries. These collections use different units.",
+  "limitation": "The inventory is not a count of independent studies or validated targets.",
+  "sources": [
+    "src/neuro_target_discovery/data/synthetic_compounds.json",
+    "src/neuro_target_discovery/data/synthetic_peptides.json",
+    "src/neuro_target_discovery/data/synthetic_target_evidence.json"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

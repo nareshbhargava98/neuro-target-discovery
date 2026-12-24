@@ -1,0 +1,12 @@
+{
+  "project": "neuro-target-discovery",
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "evidence_source"
+      ]
+    }
+  ],
+  "status": "Human review required"
+}

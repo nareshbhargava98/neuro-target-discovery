@@ -1,4 +1,22 @@
-# neuro-target-discovery
+# Neuroscience | Are all records the same kind?
+
+Count entries by file rather than treating every row as an independent study.
+
+[![Entries across files: 44 · Evidence entries: 24](media/review.gif)](media/showcase.mp4)
+
+**24 ÷ 44 × 100 = 54.55%** · Entries across files: 44 · Evidence entries: 24
+
+The other files contain 12 compound entries and 8 peptide entries. These collections use different units. The inventory is not a count of independent studies or validated targets.
+
+[See the calculation](SHOWCASE.md) · [Source figures](examples/report-input.json) · [Result](examples/report-result.json) · [HD video](media/showcase.mp4) · [Still image](media/showcase-poster.png)
+
+Run `python -m agents.report` locally or [check an answer from Claude or ChatGPT](SHOWCASE.md#check-a-claude-or-chatgpt-answer).
+[Agents](AGENTS.md) · [Skill library](SKILLS.md) · [Report skill](skills/check-report/SKILL.md)
+
+Synthetic project example or software check. The 3D artwork is illustrative. Research and education only.
+
+## Original toolkit: neuro-target-discovery
+<!-- review-end -->
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -291,3 +309,9 @@ pharmacology, toxicology and scientific software.
 ## License
 
 MIT. Copyright (c) 2026 Naresh Vallakati. See [LICENSE](LICENSE).
+
+
+<!-- agent-showcase -->
+## Synthetic agent showcase
+
+See [SHOWCASE.md](SHOWCASE.md) for the source-linked report, animated walkthrough, and [SKILLS.md](SKILLS.md) index. The example is synthetic and not validated for clinical or regulatory use.

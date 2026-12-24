@@ -110,3 +110,15 @@ Every analysis the agent returns contains, in order:
 
 When `--json` is used, the agent returns the module's `as_dict()` payload
 unchanged and adds no invented fields.
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-evidence-source/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[Are all records the same kind?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+The inventory is not a count of independent studies or validated targets.
